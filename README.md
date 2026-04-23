@@ -31,3 +31,28 @@ px,  Nothing (Fixed),  "Borders,   small icons."
 %,  Parent Container,  Responsive layouts  (columns).
 em,  Current/Parent Font,  Internal spacing (padding).
 rem,  Root (HTML) Font,  "Everything else   (font-size, margins)."
+
+
+2.Why we prefer to use Class instead of Id in CSS
+While an id works perfectly fine for styling, the tech community prefers classes for three main reasons:
+
+A. Reusability (The "Template" Rule)
+ID: An ID is unique. You can only use #my-button once per page.
+
+Class: You can use .btn-style on 50 different buttons.
+
+Why it matters: In your profile card project, you might have five "info-groups." Using a class allows you to style them all with one block of code instead of writing five separate IDs.
+
+B. Specificity (The "Weight" Rule)
+In CSS, there is a "ranking" system. IDs are much "heavier" than classes.
+
+If you style a button with an ID, it is very hard to override that style later with another class.
+
+Classes are "lighter," making your CSS easier to manage and change as your project grows.
+
+C. Teamwork and Scalability
+In professional environments like Kode10x, you want your code to be flexible.
+
+IDs are usually reserved for JavaScript (to find a specific element to add logic to) or for Linking (anchors in a URL).
+
+Classes are reserved for Styling. Keeping these separate makes your code cleaner and easier for a teammate to read.
